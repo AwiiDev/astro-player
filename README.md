@@ -1,12 +1,22 @@
-# Astro Player
+# Astro Player — IPTV XUI One, panel d'activation et application Android / iOS
 
-**Un lecteur IPTV premium pour mobile, tablette et Android TV.** Application développée par **AwiiDev** avec Flutter.
-Elle lit les sources Xtream Codes et M3U / M3U8, avec le guide des programmes XMLTV (EPG), et se pilote aussi bien
-au doigt qu'à la télécommande. L'interface est en français, en arabe et en anglais.
+**La solution IPTV complète, prête à votre nom.** Développée par **AwiiDev**, elle réunit deux pièces :
+
+- **Un panel d'activation relié à XUI One.** Vous y créez les codes d'activation de vos clients et vous les gérez.
+- **Une application complète en Flutter pour Android, iOS et Android TV.** Le client saisit son code d'activation :
+  l'application se connecte à votre serveur, sans identifiants ni lien M3U à taper.
 
 ![Astro Player, l'écran Direct](screenshots/01-direct.webp)
 
-> Ce dépôt présente l'application en images. Le code source n'est pas publié.
+> Ce dépôt présente le projet en images. Le code source n'est pas publié.
+
+## L'activation par code
+
+1. Vous créez un code d'activation dans le panel, pour un client.
+2. Le client installe l'application et saisit ce code.
+3. L'application s'active et charge les chaînes, les films et les séries de votre serveur XUI One.
+
+Vous gardez la main depuis le panel : un code se crée, se suit et se désactive sans toucher à l'application.
 
 ## Ce que fait l'application
 
@@ -17,7 +27,7 @@ au doigt qu'à la télécommande. L'interface est en français, en arabe et en a
 - **Recherche** dans les chaînes, les films et les séries.
 - **Trois langues** : français, arabe (interface de droite à gauche complète) et anglais.
 - **Réglages** : lecture automatique, fond animé, rappels et mises à jour.
-- **Téléphone, tablette et Android TV**, avec une navigation pensée pour la télécommande.
+- **Android, iOS et Android TV**, avec une navigation pensée pour la télécommande.
 
 ## Captures
 
@@ -37,15 +47,17 @@ au doigt qu'à la télécommande. L'interface est en français, en arabe et en a
 |---|---|
 | ![Choix de la langue](screenshots/08-langue.webp) | ![Réglages](screenshots/09-reglages.webp) |
 
-L'application ne fournit aucune chaîne ni aucun contenu : elle lit les sources que l'utilisateur ajoute lui-même.
+Astro Player ne fournit aucune chaîne ni aucun contenu : l'application se connecte au serveur XUI One de l'opérateur.
 
 ## Technologies
 
-Flutter · Dart · Cubit / BLoC · moteur de lecture mpv · Xtream Codes · M3U · XMLTV
+Application : Flutter · Dart · Cubit / BLoC · moteur de lecture mpv · Xtream Codes · M3U · XMLTV
+
+Serveur : XUI One, avec le panel d'activation par code
 
 ## Démo, prix et version à votre nom
 
-Astro Player est disponible sur devis, avec une démo. Contactez **AwiiDev** :
+Le panel et l'application sont disponibles sur devis, avec une démo. Contactez **AwiiDev** :
 
 - Site : [awiidev.site](https://awiidev.site)
 - WhatsApp : [+213 660 90 51 35](https://wa.me/213660905135?text=Bonjour%20AwiiDev%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20Astro%20Player.)
